@@ -1,0 +1,45 @@
+name: CI (Windows Build & Tests)
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'data/**'
+      - 'README.md'
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  verify-windows:
+    name: Verify JS & Rust on Windows
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo dependencies
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Validate frontend JS syntax
+        shell: pwsh
+        run: |
+          Get-ChildItem -Path ui -Filter *.js | ForEach-Object {
+            Write-Host "Checking $($_.FullName)"
+            node --check $_.FullName
+          }
+
+      - name: Run Rust unit tests
+        shell: pwsh
+        run: cargo test --manifest-path src-tauri/Cargo.toml -- --nocapture
+
+      - name: Verify release build compiles
+        shell: pwsh
+        run: cargo check --manifest-path src-tauri/Cargo.toml --release

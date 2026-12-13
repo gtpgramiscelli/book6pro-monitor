@@ -1,0 +1,605 @@
+{
+  "metadata": {
+    "sku": "NP960XJG-LG1BR",
+    "product_name": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+    "timezone": "America/Sao_Paulo",
+    "baseline_mode": "effective_with_cashback",
+    "margin_pct": 0.1,
+    "historical_low_effective_brl": 8254.7,
+    "historical_low_effective_note": "Inter Shop 21% cashback (11/11 e Black Friday 27/11/2026)",
+    "historical_low_direct_brl": 8800.0,
+    "historical_low_direct_note": "Clube Samsung Pix + cupom VEMPROCLUBE (04/09/2026, relato Pelando)",
+    "target_ceiling_brl": 9080.17,
+    "last_updated": "2026-12-11T17:12:00-03:00",
+    "consecutive_failures": 0,
+    "consecutive_degraded": 0
+  },
+  "entries": [
+    {
+      "id": "seed-2026-08-26",
+      "timestamp": "2026-08-26T12:00:00-03:00",
+      "date_label": "26/08",
+      "source_type": "historical_seed",
+      "best_effective_brl": 12869.1,
+      "best_direct_brl": 12869.1,
+      "best_installment_brl": 14299.0,
+      "best_offer": {
+        "store": "Samsung Shop Brasil",
+        "source": "Samsung Brasil",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 12869.1,
+        "price_effective_brl": 12869.1,
+        "price_installment_brl": 14299.0,
+        "installments_max": 18,
+        "payment_method": "Pix/à vista (10% off) ou 18x sem juros",
+        "coupon": null,
+        "cashback_pct": 0.0,
+        "cashback_brl": 0.0,
+        "url": "https://www.samsung.com/br/computers/samsung-book/galaxy-book6-pro-ultra-x7-32gb-1tb-np960xjg-lg1br/",
+        "in_stock": true,
+        "notes": "Lançamento oficial no Brasil"
+      },
+      "best_installment_offer": {
+        "store": "Samsung Shop Brasil",
+        "source": "Samsung Brasil",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 12869.1,
+        "price_effective_brl": 12869.1,
+        "price_installment_brl": 14299.0,
+        "installments_max": 18,
+        "payment_method": "Pix/à vista (10% off) ou 18x sem juros",
+        "coupon": null,
+        "cashback_pct": 0.0,
+        "cashback_brl": 0.0,
+        "url": "https://www.samsung.com/br/computers/samsung-book/galaxy-book6-pro-ultra-x7-32gb-1tb-np960xjg-lg1br/",
+        "in_stock": true,
+        "notes": "Lançamento oficial no Brasil"
+      },
+      "offers": [
+        {
+          "store": "Samsung Shop Brasil",
+          "source": "Samsung Brasil",
+          "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 12869.1,
+          "price_effective_brl": 12869.1,
+          "price_installment_brl": 14299.0,
+          "installments_max": 18,
+          "payment_method": "Pix/à vista (10% off) ou 18x sem juros",
+          "coupon": null,
+          "cashback_pct": 0.0,
+          "cashback_brl": 0.0,
+          "url": "https://www.samsung.com/br/computers/samsung-book/galaxy-book6-pro-ultra-x7-32gb-1tb-np960xjg-lg1br/",
+          "in_stock": true,
+          "notes": "Lançamento oficial no Brasil"
+        }
+      ],
+      "audit": {
+        "status": "OK",
+        "sources_checked": [
+          "Samsung Brasil"
+        ],
+        "sources_valid": [
+          "Samsung Brasil"
+        ],
+        "rejected_offers": [],
+        "notes": "Lançamento oficial no Brasil",
+        "aggregator_freshness_ok": true,
+        "aggregator_last_updated_hours": 0.0
+      }
+    },
+    {
+      "id": "seed-2026-09-04",
+      "timestamp": "2026-09-04T16:45:00-03:00",
+      "date_label": "04/09",
+      "source_type": "historical_seed",
+      "best_effective_brl": 8800.0,
+      "best_direct_brl": 8800.0,
+      "best_installment_brl": null,
+      "best_offer": {
+        "store": "Clube Samsung",
+        "source": "Pelando",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 8800.0,
+        "price_effective_brl": 8800.0,
+        "price_installment_brl": null,
+        "installments_max": null,
+        "payment_method": "Pix + cupom relâmpago (relato Pelando)",
+        "coupon": "VEMPROCLUBE",
+        "cashback_pct": 0.0,
+        "cashback_brl": 0.0,
+        "url": "https://www.pelando.com.br/d/notebook-samsung-galaxy-book6-pro-14-amoled-ultra-x7-358h-32gb-1tb-ssd-arc-b390-windows-11-124-kg-grafite-49fa",
+        "in_stock": true,
+        "notes": "Relato de promoção relâmpago Clube Samsung"
+      },
+      "best_installment_offer": null,
+      "offers": [
+        {
+          "store": "Clube Samsung",
+          "source": "Pelando",
+          "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 8800.0,
+          "price_effective_brl": 8800.0,
+          "price_installment_brl": null,
+          "installments_max": null,
+          "payment_method": "Pix + cupom relâmpago (relato Pelando)",
+          "coupon": "VEMPROCLUBE",
+          "cashback_pct": 0.0,
+          "cashback_brl": 0.0,
+          "url": "https://www.pelando.com.br/d/notebook-samsung-galaxy-book6-pro-14-amoled-ultra-x7-358h-32gb-1tb-ssd-arc-b390-windows-11-124-kg-grafite-49fa",
+          "in_stock": true,
+          "notes": "Relato de promoção relâmpago Clube Samsung"
+        }
+      ],
+      "audit": {
+        "status": "OK",
+        "sources_checked": [
+          "Pelando"
+        ],
+        "sources_valid": [
+          "Pelando"
+        ],
+        "rejected_offers": [],
+        "notes": "Relato de promoção relâmpago Clube Samsung",
+        "aggregator_freshness_ok": true,
+        "aggregator_last_updated_hours": 0.0
+      }
+    },
+    {
+      "id": "seed-2026-10-25",
+      "timestamp": "2026-10-25T12:00:00-03:00",
+      "date_label": "25/10",
+      "source_type": "historical_seed",
+      "best_effective_brl": 8689.2,
+      "best_direct_brl": 10999.0,
+      "best_installment_brl": 8689.2,
+      "best_offer": {
+        "store": "Inter Shop",
+        "source": "Bench Promos",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10999.0,
+        "price_effective_brl": 8689.2,
+        "price_installment_brl": 8689.2,
+        "installments_max": 10,
+        "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+        "coupon": null,
+        "cashback_pct": 21.0,
+        "cashback_brl": 2309.79,
+        "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmvs9s6x10075ny071l4n3e4l",
+        "in_stock": true,
+        "notes": "Inter Shop 21% cashback (paga R$ 10.999, recebe R$ 2.309,79)"
+      },
+      "best_installment_offer": {
+        "store": "Inter Shop",
+        "source": "Bench Promos",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10999.0,
+        "price_effective_brl": 8689.2,
+        "price_installment_brl": 8689.2,
+        "installments_max": 10,
+        "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+        "coupon": null,
+        "cashback_pct": 21.0,
+        "cashback_brl": 2309.79,
+        "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmvs9s6x10075ny071l4n3e4l",
+        "in_stock": true,
+        "notes": "Inter Shop 21% cashback (paga R$ 10.999, recebe R$ 2.309,79)"
+      },
+      "offers": [
+        {
+          "store": "Inter Shop",
+          "source": "Bench Promos",
+          "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 10999.0,
+          "price_effective_brl": 8689.2,
+          "price_installment_brl": 8689.2,
+          "installments_max": 10,
+          "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+          "coupon": null,
+          "cashback_pct": 21.0,
+          "cashback_brl": 2309.79,
+          "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmvs9s6x10075ny071l4n3e4l",
+          "in_stock": true,
+          "notes": "Inter Shop 21% cashback (paga R$ 10.999, recebe R$ 2.309,79)"
+        }
+      ],
+      "audit": {
+        "status": "OK",
+        "sources_checked": [
+          "Bench Promos"
+        ],
+        "sources_valid": [
+          "Bench Promos"
+        ],
+        "rejected_offers": [],
+        "notes": "Inter Shop 21% cashback (paga R$ 10.999, recebe R$ 2.309,79)",
+        "aggregator_freshness_ok": true,
+        "aggregator_last_updated_hours": 0.0
+      }
+    },
+    {
+      "id": "seed-2026-10-29",
+      "timestamp": "2026-10-29T14:39:00-03:00",
+      "date_label": "29/10",
+      "source_type": "historical_seed",
+      "best_effective_brl": 8354.7,
+      "best_direct_brl": 10449.0,
+      "best_installment_brl": 8354.7,
+      "best_offer": {
+        "store": "Inter Shop",
+        "source": "Bench Promos",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10449.0,
+        "price_effective_brl": 8354.7,
+        "price_installment_brl": 8354.7,
+        "installments_max": 10,
+        "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+        "coupon": null,
+        "cashback_pct": 21.0,
+        "cashback_brl": 2194.79,
+        "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmvttxykm0082pg07dzswruq7",
+        "in_stock": true,
+        "notes": "Inter Shop 21% cashback"
+      },
+      "best_installment_offer": {
+        "store": "Inter Shop",
+        "source": "Bench Promos",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10449.0,
+        "price_effective_brl": 8354.7,
+        "price_installment_brl": 8354.7,
+        "installments_max": 10,
+        "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+        "coupon": null,
+        "cashback_pct": 21.0,
+        "cashback_brl": 2194.79,
+        "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmvttxykm0082pg07dzswruq7",
+        "in_stock": true,
+        "notes": "Inter Shop 21% cashback"
+      },
+      "offers": [
+        {
+          "store": "Inter Shop",
+          "source": "Bench Promos",
+          "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 10449.0,
+          "price_effective_brl": 8354.7,
+          "price_installment_brl": 8354.7,
+          "installments_max": 10,
+          "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+          "coupon": null,
+          "cashback_pct": 21.0,
+          "cashback_brl": 2194.79,
+          "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmvttxykm0082pg07dzswruq7",
+          "in_stock": true,
+          "notes": "Inter Shop 21% cashback"
+        }
+      ],
+      "audit": {
+        "status": "OK",
+        "sources_checked": [
+          "Bench Promos"
+        ],
+        "sources_valid": [
+          "Bench Promos"
+        ],
+        "rejected_offers": [],
+        "notes": "Inter Shop 21% cashback",
+        "aggregator_freshness_ok": true,
+        "aggregator_last_updated_hours": 0.0
+      }
+    },
+    {
+      "id": "seed-2026-11-11",
+      "timestamp": "2026-11-11T13:38:00-03:00",
+      "date_label": "11/11",
+      "source_type": "historical_seed",
+      "best_effective_brl": 8254.7,
+      "best_direct_brl": 10449.0,
+      "best_installment_brl": 8254.7,
+      "best_offer": {
+        "store": "Inter Shop",
+        "source": "Bench Promos",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10449.0,
+        "price_effective_brl": 8254.7,
+        "price_installment_brl": 8254.7,
+        "installments_max": 10,
+        "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+        "coupon": null,
+        "cashback_pct": 21.0,
+        "cashback_brl": 2194.29,
+        "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmwcn4zlt00nqrr07lm6b6xy7",
+        "in_stock": true,
+        "notes": "Menor histórico (11/11) - Inter Shop 21% cashback"
+      },
+      "best_installment_offer": {
+        "store": "Inter Shop",
+        "source": "Bench Promos",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10449.0,
+        "price_effective_brl": 8254.7,
+        "price_installment_brl": 8254.7,
+        "installments_max": 10,
+        "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+        "coupon": null,
+        "cashback_pct": 21.0,
+        "cashback_brl": 2194.29,
+        "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmwcn4zlt00nqrr07lm6b6xy7",
+        "in_stock": true,
+        "notes": "Menor histórico (11/11) - Inter Shop 21% cashback"
+      },
+      "offers": [
+        {
+          "store": "Inter Shop",
+          "source": "Bench Promos",
+          "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 10449.0,
+          "price_effective_brl": 8254.7,
+          "price_installment_brl": 8254.7,
+          "installments_max": 10,
+          "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+          "coupon": null,
+          "cashback_pct": 21.0,
+          "cashback_brl": 2194.29,
+          "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmwcn4zlt00nqrr07lm6b6xy7",
+          "in_stock": true,
+          "notes": "Menor histórico (11/11) - Inter Shop 21% cashback"
+        }
+      ],
+      "audit": {
+        "status": "OK",
+        "sources_checked": [
+          "Bench Promos"
+        ],
+        "sources_valid": [
+          "Bench Promos"
+        ],
+        "rejected_offers": [],
+        "notes": "Menor histórico (11/11) - Inter Shop 21% cashback",
+        "aggregator_freshness_ok": true,
+        "aggregator_last_updated_hours": 0.0
+      }
+    },
+    {
+      "id": "seed-2026-11-27",
+      "timestamp": "2026-11-27T12:00:00-03:00",
+      "date_label": "27/11",
+      "source_type": "historical_seed",
+      "best_effective_brl": 8254.7,
+      "best_direct_brl": 10449.0,
+      "best_installment_brl": 8254.7,
+      "best_offer": {
+        "store": "Inter Shop",
+        "source": "Bench Promos",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10449.0,
+        "price_effective_brl": 8254.7,
+        "price_installment_brl": 8254.7,
+        "installments_max": 10,
+        "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+        "coupon": null,
+        "cashback_pct": 21.0,
+        "cashback_brl": 2194.29,
+        "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmw5lhzzz00grnv07h44bunvk",
+        "in_stock": true,
+        "notes": "Menor histórico (Black Friday) - Inter Shop 21% cashback"
+      },
+      "best_installment_offer": {
+        "store": "Inter Shop",
+        "source": "Bench Promos",
+        "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10449.0,
+        "price_effective_brl": 8254.7,
+        "price_installment_brl": 8254.7,
+        "installments_max": 10,
+        "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+        "coupon": null,
+        "cashback_pct": 21.0,
+        "cashback_brl": 2194.29,
+        "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmw5lhzzz00grnv07h44bunvk",
+        "in_stock": true,
+        "notes": "Menor histórico (Black Friday) - Inter Shop 21% cashback"
+      },
+      "offers": [
+        {
+          "store": "Inter Shop",
+          "source": "Bench Promos",
+          "title": "Samsung Galaxy Book6 Pro 16\" (Intel Core Ultra X7 358H, 32GB RAM, 1TB SSD, Arc B390, ABNT2)",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 10449.0,
+          "price_effective_brl": 8254.7,
+          "price_installment_brl": 8254.7,
+          "installments_max": 10,
+          "payment_method": "10x sem juros Cartão Inter ou Pix (21% cashback)",
+          "coupon": null,
+          "cashback_pct": 21.0,
+          "cashback_brl": 2194.29,
+          "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmw5lhzzz00grnv07h44bunvk",
+          "in_stock": true,
+          "notes": "Menor histórico (Black Friday) - Inter Shop 21% cashback"
+        }
+      ],
+      "audit": {
+        "status": "OK",
+        "sources_checked": [
+          "Bench Promos"
+        ],
+        "sources_valid": [
+          "Bench Promos"
+        ],
+        "rejected_offers": [],
+        "notes": "Menor histórico (Black Friday) - Inter Shop 21% cashback",
+        "aggregator_freshness_ok": true,
+        "aggregator_last_updated_hours": 0.0
+      }
+    },
+    {
+      "id": "check-2026-12-11T17-12-00",
+      "timestamp": "2026-12-11T17:12:00-03:00",
+      "date_label": "11/12 17h",
+      "source_type": "scheduled_check",
+      "best_effective_brl": 10784.99,
+      "best_direct_brl": 10784.99,
+      "best_installment_brl": 10784.99,
+      "best_offer": {
+        "store": "Mercado Livre (Loja Oficial Samsung)",
+        "source": "Mercado Livre",
+        "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10784.99,
+        "price_effective_brl": 10784.99,
+        "price_installment_brl": 10784.99,
+        "installments_max": 10,
+        "payment_method": "Até 10x sem juros de R$ 1.078,50 c/ cupom 400 OFF (sem cupom: R$ 11.184,99 em 10x s/ juros) ou Pix",
+        "coupon": "400 OFF (ativar no anúncio)",
+        "cashback_pct": 0.0,
+        "cashback_brl": 0.0,
+        "url": "https://www.mercadolivre.com.br/notebook-samsung-galaxy-book6-pro-16-amoled-copilot-pc-windows-11-home-ultra-x7-32gb-1tb-ssd-arc-b390-159-kg/p/MLB78224604",
+        "in_stock": true,
+        "notes": null
+      },
+      "best_installment_offer": {
+        "store": "Mercado Livre (Loja Oficial Samsung)",
+        "source": "Mercado Livre",
+        "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 10784.99,
+        "price_effective_brl": 10784.99,
+        "price_installment_brl": 10784.99,
+        "installments_max": 10,
+        "payment_method": "Até 10x sem juros de R$ 1.078,50 c/ cupom 400 OFF (sem cupom: R$ 11.184,99 em 10x s/ juros) ou Pix",
+        "coupon": "400 OFF (ativar no anúncio)",
+        "cashback_pct": 0.0,
+        "cashback_brl": 0.0,
+        "url": "https://www.mercadolivre.com.br/notebook-samsung-galaxy-book6-pro-16-amoled-copilot-pc-windows-11-home-ultra-x7-32gb-1tb-ssd-arc-b390-159-kg/p/MLB78224604",
+        "in_stock": true,
+        "notes": null
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre (Loja Oficial Samsung)",
+          "source": "Mercado Livre",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 10784.99,
+          "price_effective_brl": 10784.99,
+          "price_installment_brl": 10784.99,
+          "installments_max": 10,
+          "payment_method": "Até 10x sem juros de R$ 1.078,50 c/ cupom 400 OFF (sem cupom: R$ 11.184,99 em 10x s/ juros) ou Pix",
+          "coupon": "400 OFF (ativar no anúncio)",
+          "cashback_pct": 0.0,
+          "cashback_brl": 0.0,
+          "url": "https://www.mercadolivre.com.br/notebook-samsung-galaxy-book6-pro-16-amoled-copilot-pc-windows-11-home-ultra-x7-32gb-1tb-ssd-arc-b390-159-kg/p/MLB78224604",
+          "in_stock": true,
+          "notes": null
+        },
+        {
+          "store": "Samsung Shop Brasil",
+          "source": "Qual Notebook Comprar",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Ultra X7 358H, 32GB, 1TB SSD, NP960XJG-LG1BR",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 10889.0,
+          "price_effective_brl": 10889.0,
+          "price_installment_brl": 14299.0,
+          "installments_max": 18,
+          "payment_method": "Pix/à vista c/ cupom MEUDESCONTO (s/ cupom: R$ 12.869,10 à vista ou 18x de R$ 794,38 sem juros)",
+          "coupon": "MEUDESCONTO",
+          "cashback_pct": 0.0,
+          "cashback_brl": 0.0,
+          "url": "https://shop.samsung.com/br/samsung-galaxy-book6-pro-16-touch-amoled-2x-ultra-x7-358h-32gb-1tb-ssd-intel-arc-b390/p",
+          "in_stock": true,
+          "notes": null
+        },
+        {
+          "store": "Magazine Luiza (Loja Oficial Samsung)",
+          "source": "Magazine Luiza",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 11066.07,
+          "price_effective_brl": 11066.07,
+          "price_installment_brl": 11899.0,
+          "installments_max": 10,
+          "payment_method": "Pix R$ 11.066,07 (7% off) ou 10x de R$ 1.189,90 sem juros (R$ 11.899,00)",
+          "coupon": null,
+          "cashback_pct": 0.0,
+          "cashback_brl": 0.0,
+          "url": "https://www.magazineluiza.com.br/notebook-samsung-galaxy-book6-pro-16-amoled-copilot-pc-windows-11-home-ultra-x7-32gb-1tb-ssd-arc-b390-1-59-kg/p/je85dd67k9/in/nsbo/",
+          "in_stock": true,
+          "notes": null
+        },
+        {
+          "store": "Amazon Brasil",
+          "source": "Bench Promos",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" NP960XJG-LG1BR Intel Core Ultra X7 358H 32GB RAM 1TB SSD Windows 11 Home",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 11899.0,
+          "price_effective_brl": 11899.0,
+          "price_installment_brl": 11899.0,
+          "installments_max": 12,
+          "payment_method": "12x de R$ 991,58 sem juros ou à vista (R$ 11.899,00)",
+          "coupon": null,
+          "cashback_pct": 0.0,
+          "cashback_brl": 0.0,
+          "url": "https://benchpromos.com.br/notebooks/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home",
+          "in_stock": true,
+          "notes": null
+        },
+        {
+          "store": "Inter Shop (Parceiro Samsung)",
+          "source": "Inter Shop",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg Grafite | Samsung",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 12869.1,
+          "price_effective_brl": 12740.41,
+          "price_installment_brl": null,
+          "installments_max": null,
+          "payment_method": "À vista via Inter Shop (1% cashback correntista = R$ 128,69; sem campanha de 21% ativa hoje)",
+          "coupon": null,
+          "cashback_pct": 1.0,
+          "cashback_brl": 128.69,
+          "url": "https://shopping.inter.co/Notebook-Samsung-Galaxy-Book6/pa/ea5c2894-1f2e-42d7-bccc-e6f340475679",
+          "in_stock": true,
+          "notes": null
+        }
+      ],
+      "audit": {
+        "status": "OK",
+        "sources_checked": [
+          "Qual Notebook Comprar",
+          "Bench Promos",
+          "Mercado Livre",
+          "Magazine Luiza",
+          "Samsung Shop Brasil",
+          "Inter Shop"
+        ],
+        "sources_valid": [
+          "Mercado Livre",
+          "Qual Notebook Comprar",
+          "Magazine Luiza",
+          "Bench Promos",
+          "Inter Shop"
+        ],
+        "rejected_offers": [],
+        "notes": "Baseline ao vivo coletado em 11/12/2026 (17h12 BRT). Qual Notebook Comprar atualizado em 11/dez às 13h26 BRT (~3,8h atrás); Bench Promos, Mercado Livre, Magazine Luiza, Samsung Shop Brasil e Inter Shop verificados diretamente.",
+        "aggregator_freshness_ok": true,
+        "aggregator_last_updated_hours": 3.8
+      }
+    }
+  ]
+}

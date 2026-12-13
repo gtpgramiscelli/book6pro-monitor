@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book6 Pro 16" Monitor — NP960XJG-LG1BR</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegação principal">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <rect width="36" height="36" rx="9" fill="#0F1B38" />
+            <rect x="6.5" y="8" width="23" height="14.5" rx="2.2" fill="#DCE7F7" />
+            <rect x="8" y="9.5" width="20" height="11.5" rx="1.2" fill="#0B1326" />
+            <rect x="8.5" y="16.5" width="19" height="4" rx="0.8" fill="#10B981" fill-opacity="0.22" />
+            <path d="M10.5 12.2L14.5 13.8L18 12.4L21.5 16L25 18.4" stroke="#34D399" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="25" cy="18.4" r="2.2" fill="#10B981" stroke="#ECFDF5" stroke-width="0.9" />
+            <rect x="4" y="23.5" width="28" height="3.2" rx="1.6" fill="#C7D7EE" />
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-title">Book6 Pro 16"</div>
+          <div class="brand-sku">NP960XJG-LG1BR</div>
+        </div>
+      </div>
+
+      <div class="nav-section-label">Monitoramento</div>
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="overview" id="nav-overview" type="button">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="2.5" y="2.5" width="6.5" height="6.5" rx="1.5" />
+            <rect x="11" y="2.5" width="6.5" height="6.5" rx="1.5" />
+            <rect x="2.5" y="11" width="6.5" height="6.5" rx="1.5" />
+            <rect x="11" y="11" width="6.5" height="6.5" rx="1.5" />
+          </svg>
+          <span>Visão Geral</span>
+        </button>
+
+        <button class="nav-item" data-view="weekly" id="nav-weekly" type="button">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="2.5" y="3.5" width="15" height="14" rx="2" />
+            <path d="M2.5 7.5h15M6.5 2v3M13.5 2v3" stroke-linecap="round" />
+            <path d="M6 12l2.5-1.5L11 13l3-2.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Semana (7 Dias)</span>
+        </button>
+
+        <button class="nav-item" data-view="launch" id="nav-launch" type="button">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M3 15.5h14" stroke-linecap="round" />
+            <path d="M4 12.5l3.5-4 3 2.5L16 5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="16" cy="5" r="1.4" fill="currentColor" stroke="none" />
+          </svg>
+          <span>Desde o Lançamento</span>
+        </button>
+
+        <button class="nav-item" data-view="live" id="nav-live" type="button">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="10" cy="10" r="2.2" fill="currentColor" stroke="none" />
+            <path d="M6.4 6.4a5.1 5.1 0 0 0 0 7.2M13.6 6.4a5.1 5.1 0 0 1 0 7.2" stroke-linecap="round" />
+            <path d="M3.9 3.9a8.6 8.6 0 0 0 0 12.2M16.1 3.9a8.6 8.6 0 0 1 0 12.2" stroke-linecap="round" />
+          </svg>
+          <span>Checagem Ao Vivo</span>
+        </button>
+      </nav>
+
+      <div class="nav-section-label">Aplicativo</div>
+      <nav class="nav-list">
+        <button class="nav-item" data-view="settings" id="nav-settings" type="button">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="10" cy="10" r="2.8" />
+            <path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4" stroke-linecap="round" />
+          </svg>
+          <span>Configurações</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="cloud-card">
+          <div class="cloud-card-top">
+            <span id="sidebar-audit-badge" class="badge badge-neutral">SINCRONIZANDO</span>
+            <span id="sidebar-source-mode" class="source-mode-pill">—</span>
+          </div>
+          <div class="cloud-meta">
+            <div class="cloud-meta-row">
+              <span>Última sincronização</span>
+              <strong id="sidebar-last-sync">—</strong>
+            </div>
+            <div class="cloud-schedule">
+              10h e 18h BRT · Resumo sexta 11h
+            </div>
+          </div>
+          <button id="btn-sidebar-sync" class="btn btn-secondary btn-sm btn-full" type="button">
+            Sincronizar Nuvem
+          </button>
+        </div>
+
+        <div class="theme-switcher" role="group" aria-label="Tema de aparência">
+          <button class="theme-btn" data-theme-choice="system" type="button" title="Seguir tema do Windows">Sistema</button>
+          <button class="theme-btn" data-theme-choice="light" type="button" title="Tema claro">Claro</button>
+          <button class="theme-btn" data-theme-choice="dark" type="button" title="Tema escuro">Escuro</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="view-title" class="view-title">Visão Geral</h1>
+          <p id="view-subtitle" class="view-subtitle">
+            Samsung Galaxy Book6 Pro 16" · Intel Core Ultra X7 358H · 32 GB · 1 TB SSD
+          </p>
+        </div>
+        <div class="topbar-right">
+          <div id="topbar-buyzone-pill" class="status-pill status-pill-neutral">
+            Aguardando dados...
+          </div>
+          <button id="btn-topbar-live" class="btn btn-primary btn-sm" type="button">
+            Checar ao vivo
+          </button>
+        </div>
+      </header>
+
+      <div id="banner-area" class="banner-area" aria-live="polite"></div>
+
+      <main id="main-content" class="main-content"></main>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

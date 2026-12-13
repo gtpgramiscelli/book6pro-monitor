@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Book6 Pro 16 Monitor",
+  "version": "1.0.0",
+  "identifier": "io.github.gtpgramiscelli.book6pro.monitor",
+  "build": {
+    "beforeBuildCommand": "",
+    "beforeDevCommand": "",
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Book6 Pro 16\" Monitor — NP960XJG-LG1BR",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 960,
+        "minHeight": 640,
+        "resizable": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: asset: https://asset.localhost; style-src 'self' 'unsafe-inline'; script-src 'self'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico",
+      "icons/icon.png"
+    ],
+    "category": "Utility",
+    "shortDescription": "Monitor de precos do Samsung Galaxy Book6 Pro 16 (NP960XJG-LG1BR)",
+    "longDescription": "Aplicativo nativo Windows para monitoramento auditado de precos, historico semanal e alertas na Zona de Compra do Samsung Galaxy Book6 Pro 16 (32 GB / 1 TB, SKU NP960XJG-LG1BR).",
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}
