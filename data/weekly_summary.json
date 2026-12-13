@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T22:02:25-03:00",
-  "as_of_date": "2026-12-12",
+  "generated_at": "2026-12-13T10:01:20-03:00",
+  "as_of_date": "2026-12-13",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
   "historical_low_effective_brl": 8254.7,
@@ -8,20 +8,20 @@
   "target_ceiling_brl": 9080.17,
   "margin_pct": 0.1,
   "window": {
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-12",
-    "label": "06/12 a 12/12/2026",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-13",
+    "label": "07/12 a 13/12/2026",
     "days_count": 7
   },
   "executive_summary": {
     "week_min_effective_brl": 10349.0,
     "week_min_effective_store": "Samsung Shop Brasil",
-    "week_min_effective_date": "2026-12-12",
+    "week_min_effective_date": "2026-12-13",
     "week_min_installment_brl": 10784.0,
     "week_min_installment_detail": "10x s/ juros de R$ 1.078,40 (ML c/ 400 OFF)",
     "week_min_installment_store": "Mercado Livre (Loja Oficial Samsung)",
-    "week_max_effective_brl": 11066.0,
-    "week_avg_effective_brl": 10835.71,
+    "week_max_effective_brl": 11049.0,
+    "week_avg_effective_brl": 10733.28,
     "prev_week_min_effective_brl": 11066.0,
     "delta_vs_prev_week_brl": -717.0,
     "delta_vs_prev_week_pct": -6.48,
@@ -29,28 +29,12 @@
     "gap_to_ceiling_pct": 13.97,
     "in_buy_zone": false,
     "days_with_data": 7,
-    "audit_checks_total": 1,
-    "audit_ok_count": 1,
+    "audit_checks_total": 2,
+    "audit_ok_count": 2,
     "audit_degraded_count": 0,
     "audit_failed_count": 0
   },
   "last_7_days": [
-    {
-      "date": "2026-12-06",
-      "date_label": "06/12",
-      "weekday_short": "Dom",
-      "min_effective_brl": 11066.0,
-      "min_installment_brl": null,
-      "min_direct_brl": 11066.0,
-      "installment_detail": null,
-      "best_store": "Magazine Luiza / Varejo BR (via QNC)",
-      "best_installment_store": null,
-      "coupon_cashback": "Pix 7% off (QNC)",
-      "url": "https://quenotebookcomprar.com.br/samsung-galaxy-book6-pro-np960xjg-lg1br/",
-      "checks_count": 0,
-      "in_buy_zone": false,
-      "provenance": "Histórico verificado"
-    },
     {
       "date": "2026-12-07",
       "date_label": "07/12",
@@ -146,6 +130,22 @@
       "checks_count": 0,
       "in_buy_zone": false,
       "provenance": "Histórico verificado"
+    },
+    {
+      "date": "2026-12-13",
+      "date_label": "13/12",
+      "weekday_short": "Dom",
+      "min_effective_brl": 10349.0,
+      "min_installment_brl": 10784.99,
+      "min_direct_brl": 10349.0,
+      "installment_detail": "10x s/ juros de R$ 1.078,50",
+      "best_store": "Samsung Shop Brasil",
+      "best_installment_store": "Mercado Livre (Loja Oficial Samsung)",
+      "coupon_cashback": "Cupom: LIVE1212",
+      "url": "https://shop.samsung.com/br/samsung-galaxy-book6-pro-16-touch-amoled-2x-ultra-x7-358h-32gb-1tb-ssd-intel-arc-b390/p",
+      "checks_count": 1,
+      "in_buy_zone": false,
+      "provenance": "Coleta própria"
     }
   ],
   "weeks_since_launch": [
@@ -399,11 +399,11 @@
       "min_direct_brl": 10349.0,
       "installment_detail": "10x s/ juros de R$ 1.078,40 (ML c/ 400 OFF)",
       "best_store": "Samsung Shop Brasil",
-      "coupon_cashback": "Cupom: LIVE1212 (à vista) · ML 400 OFF (10x)",
-      "url": "https://quenotebookcomprar.com.br/samsung-galaxy-book6-pro-np960xjg-lg1br/",
+      "coupon_cashback": "Cupom: LIVE1212",
+      "url": "https://shop.samsung.com/br/samsung-galaxy-book6-pro-16-touch-amoled-2x-ultra-x7-358h-32gb-1tb-ssd-intel-arc-b390/p",
       "in_buy_zone": false,
       "provenance": "Coleta própria",
-      "notes": "Coleta própria na semana + histórico verificado (Campanha 12.12 no Qual Notebook Comprar (12/12 às 19h27 BRT): Samsung R$ 10.349 (LIVE1212), Magalu R$ 10.566 (TOMA500), ML R$ 10.784 (400 OFF em 10x s/ juros))"
+      "notes": "Coleta própria na semana + histórico verificado (Checagem agendada 10h BRT (13/12/2026). Qual Notebook Comprar atualizado em 13/dez às 07h34 BRT (~2,4h atrás) com cupons LIVE1212 (Samsung), TOMA500 (Magalu) e 400 OFF (ML); Bench Promos confirma Amazon 12x s/ juros; sem campanha ativa de 15–21% cashback no Inter Shop.)"
     }
   ]
 }
