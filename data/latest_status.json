@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T10:01:21-03:00",
+  "generated_at": "2026-12-13T18:00:57-03:00",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
   "historical_low_effective_brl": 8254.7,
   "historical_low_direct_brl": 8800.0,
   "target_ceiling_brl": 9080.17,
   "margin_pct": 0.1,
-  "latest_timestamp": "2026-12-13T10:00:00-03:00",
+  "latest_timestamp": "2026-12-13T18:00:00-03:00",
   "latest_audit_status": "OK",
   "sources_valid_count": 4,
   "sources_checked_count": 7,
@@ -90,6 +90,40 @@
     }
   ],
   "recent_audit_log": [
+    {
+      "timestamp": "2026-12-13T18:00:00-03:00",
+      "entry_id": "check-2026-12-13T18-00-00",
+      "audit_status": "OK",
+      "sources_checked": [
+        "Qual Notebook Comprar",
+        "Bench Promos",
+        "Mercado Livre",
+        "Samsung Shop Brasil",
+        "Magazine Luiza",
+        "Amazon Brasil",
+        "Inter Shop"
+      ],
+      "sources_valid": [
+        "Qual Notebook Comprar",
+        "Magazine Luiza",
+        "Mercado Livre",
+        "Bench Promos"
+      ],
+      "valid_offer_count": 4,
+      "rejected_offers": [],
+      "best_effective_brl": 10349.0,
+      "best_direct_brl": 10349.0,
+      "best_installment_brl": 10784.99,
+      "historical_low_effective_brl": 8254.7,
+      "historical_low_direct_brl": 8800.0,
+      "target_ceiling_brl": 9080.17,
+      "decision": "NO_ALERT",
+      "is_new_all_time_low": false,
+      "consecutive_failures": 0,
+      "consecutive_degraded": 0,
+      "aggregator_freshness_ok": true,
+      "notes": "Checagem agendada 18h BRT (13/12/2026). Qual Notebook Comprar atualizado hoje às 07h34 BRT (~10,4h atrás) com cupons LIVE1212 (Samsung), TOMA500 (Magalu) e 400 OFF (ML); Bench Promos confirma Amazon 12x s/ juros; sem campanha de 15–21% cashback ativa no Inter Shop."
+    },
     {
       "timestamp": "2026-12-13T10:00:00-03:00",
       "entry_id": "check-2026-12-13T10-00-00",
