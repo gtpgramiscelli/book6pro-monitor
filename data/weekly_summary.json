@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:01:20-03:00",
+  "generated_at": "2026-12-13T18:00:56-03:00",
   "as_of_date": "2026-12-13",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
@@ -29,8 +29,8 @@
     "gap_to_ceiling_pct": 13.97,
     "in_buy_zone": false,
     "days_with_data": 7,
-    "audit_checks_total": 2,
-    "audit_ok_count": 2,
+    "audit_checks_total": 3,
+    "audit_ok_count": 3,
     "audit_degraded_count": 0,
     "audit_failed_count": 0
   },
@@ -143,7 +143,7 @@
       "best_installment_store": "Mercado Livre (Loja Oficial Samsung)",
       "coupon_cashback": "Cupom: LIVE1212",
       "url": "https://shop.samsung.com/br/samsung-galaxy-book6-pro-16-touch-amoled-2x-ultra-x7-358h-32gb-1tb-ssd-intel-arc-b390/p",
-      "checks_count": 1,
+      "checks_count": 2,
       "in_buy_zone": false,
       "provenance": "Coleta própria"
     }
