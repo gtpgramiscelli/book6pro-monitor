@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Book6 Pro 16" Monitor — NP960XJG-LG1BR</title>
+  <meta name="description" content="Monitor auditado de preços do Samsung Galaxy Book6 Pro 16 (Ultra X7 / 32 GB / 1 TB — SKU NP960XJG-LG1BR)." />
+  <meta name="theme-color" content="#090C11" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Book6 Monitor" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon-180.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="mobile-shell" id="app-root">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-brand">
+        <img class="brand-icon" src="./icons/icon-192.png" width="32" height="32" alt="" />
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <span class="brand-title">Book6 Pro 16"</span>
+            <span class="sync-dot" id="header-sync-dot" title="Status de sincronização"></span>
+          </div>
+          <span class="brand-sku">NP960XJG-LG1BR · 32GB / 1TB</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="btn-header-refresh" type="button" aria-label="Sincronizar dados agora" title="Sincronizar">
+          <svg viewBox="0 0 20 20" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16.5 10a6.5 6.5 0 1 1-1.6-4.3" />
+            <path d="M16.5 3.8v3.2h-3.2" />
+          </svg>
+        </button>
+        <button class="icon-btn" id="btn-header-theme" type="button" aria-label="Alternar tema claro ou escuro" title="Alternar tema">
+          <svg id="icon-theme-sun" viewBox="0 0 20 20" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="10" cy="10" r="3.5" />
+            <path d="M10 2.5v1.8M10 15.7v1.8M2.5 10h1.8M15.7 10h1.8M4.7 4.7l1.3 1.3M14 14l1.3 1.3M15.3 4.7L14 6M6 14l-1.3 1.3" />
+          </svg>
+          <svg id="icon-theme-moon" viewBox="0 0 20 20" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+            <path d="M16.4 12.6A6.8 6.8 0 0 1 7.4 3.6a6.8 6.8 0 1 0 9 9Z" />
+          </svg>
+        </button>
+        <button class="icon-btn" id="btn-header-settings" type="button" aria-label="Abrir configurações" title="Configurações">
+          <svg viewBox="0 0 20 20" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 5.5h8.5M14.5 5.5H17M3 10h3.5M9.5 10H17M3 14.5h9.5M15.5 14.5H17" />
+            <circle cx="13" cy="5.5" r="1.6" />
+            <circle cx="8" cy="10" r="1.6" />
+            <circle cx="14" cy="14.5" r="1.6" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Pull-to-refresh feedback strip (PWA) -->
+    <div class="ptr-indicator" id="ptr-indicator" aria-hidden="true">
+      <span class="ptr-spinner"></span>
+      <span id="ptr-text">Puxe para atualizar</span>
+    </div>
+
+    <!-- Contextual Banner Area -->
+    <div id="banner-slot" class="banner-slot" aria-live="polite"></div>
+
+    <!-- Main Scrollable Viewport -->
+    <main id="main-view" class="main-view" tabindex="-1"></main>
+
+    <!-- Bottom Tab Navigation -->
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <button class="tab-btn active" data-tab="hoje" type="button" aria-current="page">
+        <svg viewBox="0 0 22 22" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.8" />
+          <rect x="12" y="3" width="7" height="7" rx="1.8" />
+          <rect x="3" y="12" width="7" height="7" rx="1.8" />
+          <rect x="12" y="12" width="7" height="7" rx="1.8" />
+        </svg>
+        <span>Hoje</span>
+      </button>
+
+      <button class="tab-btn" data-tab="semana" type="button">
+        <svg viewBox="0 0 22 22" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="16" height="15" rx="2.2" />
+          <path d="M3 8.5h16M7.5 2.5v3M14.5 2.5v3" />
+          <path d="M6.8 14l2.8-2 2.4 2.2 3.2-2.8" />
+        </svg>
+        <span>Semana</span>
+      </button>
+
+      <button class="tab-btn" data-tab="historico" type="button">
+        <svg viewBox="0 0 22 22" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3.5 17.5h15" />
+          <path d="M4.5 13.5l4-4.5 3.3 2.7 5.2-6" />
+          <circle cx="17" cy="5.7" r="1.4" fill="currentColor" stroke="none" />
+        </svg>
+        <span>Histórico</span>
+      </button>
+
+      <button class="tab-btn" data-tab="aovivo" type="button">
+        <svg viewBox="0 0 22 22" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="2.2" fill="currentColor" stroke="none" />
+          <path d="M7.2 7.2a5.4 5.4 0 0 0 0 7.6M14.8 7.2a5.4 5.4 0 0 1 0 7.6" />
+          <path d="M4.4 4.4a9.3 9.3 0 0 0 0 13.2M17.6 4.4a9.3 9.3 0 0 1 0 13.2" />
+        </svg>
+        <span>Ao Vivo</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Settings Bottom Sheet Modal -->
+  <div class="sheet-backdrop" id="settings-backdrop" hidden>
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="settings-sheet-title">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <h2 id="settings-sheet-title">Configurações</h2>
+        <button class="icon-btn" id="btn-close-settings" type="button" aria-label="Fechar configurações">
+          <svg viewBox="0 0 20 20" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+            <path d="M5 5l10 10M15 5L5 15" />
+          </svg>
+        </button>
+      </div>
+      <div id="settings-sheet-body" class="sheet-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

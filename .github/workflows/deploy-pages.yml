@@ -1,0 +1,61 @@
+name: Deploy Mobile PWA (GitHub Pages)
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'mobile-web/**'
+      - '.github/workflows/deploy-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'pages'
+  cancel-in-progress: false
+
+jobs:
+  deploy-pwa:
+    name: Deploy mobile-web PWA to GitHub Pages
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Validate PWA files
+        run: |
+          for f in mobile-web/*.js; do
+            echo "Checking $f"
+            node --check "$f"
+          done
+          node -e "JSON.parse(require('fs').readFileSync('mobile-web/manifest.json','utf8')); console.log('manifest.json OK');"
+          test -f mobile-web/index.html
+          test -f mobile-web/sw.js
+          test -f mobile-web/icons/apple-touch-icon-180.png
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload PWA artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: mobile-web
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

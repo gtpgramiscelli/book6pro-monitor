@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-14T10:00:44-03:00",
-  "as_of_date": "2026-12-14",
+  "generated_at": "2026-12-15T08:28:18-03:00",
+  "as_of_date": "2026-12-15",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
   "historical_low_effective_brl": 8254.7,
-  "historical_low_direct_brl": 8800.0,
+  "historical_low_direct_brl": 8893.0,
   "target_ceiling_brl": 9080.17,
   "margin_pct": 0.1,
   "window": {
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-14",
-    "label": "08/12 a 14/12/2026",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-15",
+    "label": "09/12 a 15/12/2026",
     "days_count": 7
   },
   "executive_summary": {
     "week_min_effective_brl": 10349.0,
     "week_min_effective_store": "Samsung Shop Brasil",
-    "week_min_effective_date": "2026-12-13",
+    "week_min_effective_date": "2026-12-14",
     "week_min_installment_brl": 10784.0,
     "week_min_installment_detail": "10x s/ juros de R$ 1.078,40",
     "week_min_installment_store": "Mercado Livre (Loja Oficial Samsung)",
     "week_max_effective_brl": 11049.0,
-    "week_avg_effective_brl": 10662.28,
+    "week_avg_effective_brl": 10665.57,
     "prev_week_min_effective_brl": 10846.0,
     "delta_vs_prev_week_brl": -497.0,
     "delta_vs_prev_week_pct": -4.58,
@@ -29,28 +29,12 @@
     "gap_to_ceiling_pct": 13.97,
     "in_buy_zone": false,
     "days_with_data": 7,
-    "audit_checks_total": 4,
-    "audit_ok_count": 4,
+    "audit_checks_total": 5,
+    "audit_ok_count": 5,
     "audit_degraded_count": 0,
     "audit_failed_count": 0
   },
   "last_7_days": [
-    {
-      "date": "2026-12-08",
-      "date_label": "08/12",
-      "weekday_short": "Ter",
-      "min_effective_brl": 10866.0,
-      "min_installment_brl": null,
-      "min_direct_brl": 10866.0,
-      "installment_detail": null,
-      "best_store": "Varejo BR (via Qual Notebook Comprar)",
-      "best_installment_store": null,
-      "coupon_cashback": "Menor à vista registrado (QNC)",
-      "url": "https://quenotebookcomprar.com.br/samsung-galaxy-book6-pro-np960xjg-lg1br/",
-      "checks_count": 0,
-      "in_buy_zone": false,
-      "provenance": "Histórico verificado"
-    },
     {
       "date": "2026-12-09",
       "date_label": "09/12",
@@ -146,6 +130,22 @@
       "checks_count": 1,
       "in_buy_zone": false,
       "provenance": "Coleta própria"
+    },
+    {
+      "date": "2026-12-15",
+      "date_label": "15/12",
+      "weekday_short": "Ter",
+      "min_effective_brl": 10889.0,
+      "min_installment_brl": 11890.0,
+      "min_direct_brl": 10889.0,
+      "installment_detail": "10x s/ juros de R$ 1.189,00",
+      "best_store": "Samsung Shop Brasil",
+      "best_installment_store": "Magazine Luiza",
+      "coupon_cashback": "Cupom: MEUDESCONTO",
+      "url": "https://shop.samsung.com/br/samsung-galaxy-book6-pro-16-touch-amoled-2x-ultra-x7-358h-32gb-1tb-ssd-intel-arc-b390/p",
+      "checks_count": 1,
+      "in_buy_zone": false,
+      "provenance": "Coleta própria"
     }
   ],
   "weeks_since_launch": [
@@ -170,16 +170,16 @@
       "week_start": "2026-08-31",
       "week_end": "2026-09-06",
       "week_label": "31/08–06/09",
-      "min_effective_brl": 8800.0,
+      "min_effective_brl": 8893.0,
       "min_installment_brl": 10981.63,
-      "min_direct_brl": 8800.0,
+      "min_direct_brl": 8893.0,
       "installment_detail": "18x s/ juros de R$ 610,09",
       "best_store": "Clube Samsung",
-      "coupon_cashback": "Cupom: VEMPROCLUBE",
-      "url": "https://www.pelando.com.br/d/notebook-samsung-galaxy-book6-pro-14-amoled-ultra-x7-358h-32gb-1tb-ssd-arc-b390-windows-11-124-kg-grafite-49fa",
+      "coupon_cashback": "Cupom: Clube Samsung (23,2% OFF)",
+      "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmtn7jdoe0jad9t0i8rt4reth",
       "in_buy_zone": true,
       "provenance": "Histórico verificado",
-      "notes": "Relato de promoção relâmpago Clube Samsung"
+      "notes": "Menor preço direto verificado do 16\" NP960XJG-LG1BR no Clube Samsung (QNC + Bench Promos)"
     },
     {
       "week_number": 3,
@@ -298,16 +298,16 @@
       "week_start": "2026-10-26",
       "week_end": "2026-11-01",
       "week_label": "26/10–01/11",
-      "min_effective_brl": 8354.7,
-      "min_installment_brl": 8354.7,
+      "min_effective_brl": 8254.71,
+      "min_installment_brl": 8254.71,
       "min_direct_brl": 10449.0,
-      "installment_detail": "10x s/ juros de R$ 835,47",
+      "installment_detail": "10x s/ juros de R$ 825,47",
       "best_store": "Inter Shop",
-      "coupon_cashback": "21% cashback (R$ 2.194,79)",
+      "coupon_cashback": "21% cashback (R$ 2.194,29)",
       "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmvttxykm0082pg07dzswruq7",
       "in_buy_zone": true,
       "provenance": "Histórico verificado",
-      "notes": "Inter Shop 21% cashback"
+      "notes": "Inter Shop 21% cashback (reconciliado: R$ 10.449,00 - 21% = R$ 8.254,71)"
     },
     {
       "week_number": 11,
@@ -336,10 +336,10 @@
       "installment_detail": "10x s/ juros de R$ 825,47",
       "best_store": "Inter Shop",
       "coupon_cashback": "21% cashback (R$ 2.194,29)",
-      "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmw9ugko400kumq07rqo4lanz",
+      "url": "https://benchpromos.com.br/promocao/notebook-samsung-galaxy-book6-pro-16-np960xjglg1br-intel-core-ultra-x7-358h-32gb-ram-1tb-ssd-windows-11-home/cmwcn4zlt00nqrr07lm6b6xy7",
       "in_buy_zone": true,
       "provenance": "Histórico verificado",
-      "notes": "Menor histórico (Semana 11/11) — Inter Shop 21% cashback em 10x s/ juros"
+      "notes": "Menor histórico (11/11) - Inter Shop 21% cashback"
     },
     {
       "week_number": 13,
@@ -402,8 +402,8 @@
       "coupon_cashback": "Cupom: LIVE1212",
       "url": "https://shop.samsung.com/br/samsung-galaxy-book6-pro-16-touch-amoled-2x-ultra-x7-358h-32gb-1tb-ssd-intel-arc-b390/p",
       "in_buy_zone": false,
-      "provenance": "Coleta própria",
-      "notes": "Coleta própria na semana + histórico verificado (Checagem agendada 10h BRT (13/12/2026). Qual Notebook Comprar atualizado em 13/dez às 07h34 BRT (~2,4h atrás) com cupons LIVE1212 (Samsung), TOMA500 (Magalu) e 400 OFF (ML); Bench Promos confirma Amazon 12x s/ juros; sem campanha ativa de 15–21% cashback no Inter Shop.)"
+      "provenance": "Misto (coleta + histórico)",
+      "notes": "Coleta própria na semana + histórico verificado (Checagem agendada 18h BRT (13/12/2026). Qual Notebook Comprar atualizado hoje às 07h34 BRT (~10,4h atrás) com cupons LIVE1212 (Samsung), TOMA500 (Magalu) e 400 OFF (ML); Bench Promos confirma Amazon 12x s/ juros; sem campanha de 15–21% cashback ativa no Inter Shop.)"
     },
     {
       "week_number": 17,

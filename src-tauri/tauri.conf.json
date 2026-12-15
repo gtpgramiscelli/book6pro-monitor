@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Book6 Pro 16 Monitor",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "identifier": "io.github.gtpgramiscelli.book6pro.monitor",
   "build": {
     "beforeBuildCommand": "",
@@ -14,10 +14,10 @@
       {
         "label": "main",
         "title": "Book6 Pro 16\" Monitor — NP960XJG-LG1BR",
-        "width": 1280,
-        "height": 820,
+        "width": 1220,
+        "height": 740,
         "minWidth": 960,
-        "minHeight": 640,
+        "minHeight": 600,
         "resizable": true,
         "center": true
       }

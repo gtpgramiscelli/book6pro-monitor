@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Book6 Pro Monitor</string>
+    <string name="notif_channel_buyzone_name">Alertas Zona de Compra</string>
+    <string name="notif_channel_buyzone_desc">Notificações imediatas quando o Galaxy Book6 Pro 16\" entrar na Zona de Compra (≤ +10% sobre o menor histórico).</string>
+</resources>

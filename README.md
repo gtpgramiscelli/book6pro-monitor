@@ -1,52 +1,64 @@
-# Book6 Pro 16" Monitor (Windows)
+# Book6 Pro 16" Monitor (Windows · Android · iPhone PWA)
 
-Aplicativo desktop nativo para Windows (Tauri v2 · Rust + WebView2) dedicado ao monitoramento auditado de preços do **Samsung Galaxy Book6 Pro 16" (Intel Core Ultra X7 358H, 32 GB RAM, 1 TB SSD, Arc B390, ABNT2 — SKU oficial Brasil `NP960XJG-LG1BR`)**.
+Suíte multiplataforma dedicada ao monitoramento auditado de preços do **Samsung Galaxy Book6 Pro 16" (Intel Core Ultra X7 358H, 32 GB RAM, 1 TB SSD, Arc B390, ABNT2 — SKU oficial Brasil `NP960XJG-LG1BR` / EAN `7892509150347`)**.
 
 ---
 
-## Baixar e Instalar no Windows 10 / 11
+## Como Instalar
 
-1. Acesse a aba **[Releases](https://github.com/gtpgramiscelli/book6pro-monitor/releases/latest)** deste repositório.
-2. Baixe o instalador da versão mais recente:
-   - **`Book6 Pro 16 Monitor_*_x64-setup.exe`** (NSIS — recomendado, instala para o usuário atual sem exigir permissão de administrador).
-   - **`Book6 Pro 16 Monitor_*_x64_en-US.msi`** (WiX — alternativa em pacote MSI padrão do Windows).
+### 1. Windows 10 / 11 (App Nativo — Tauri v2)
+1. Acesse **[Releases](https://github.com/gtpgramiscelli/book6pro-monitor/releases/latest)**.
+2. Baixe o instalador mais recente:
+   - **`Book6.Pro.16.Monitor_*_x64-setup.exe`** (NSIS — recomendado, instala para o usuário atual sem exigir administrador).
+   - **`Book6.Pro.16.Monitor_*_x64_en-US.msi`** (WiX — pacote MSI corporativo).
 3. Execute o instalador e abra o **Book6 Pro 16" Monitor** pelo Menu Iniciar.
 
-> O Windows 10/11 já inclui o Microsoft Edge WebView2 nativamente; o aplicativo não precisa de Node.js, Python nem navegador externo rodando em segundo plano.
+> O Windows 10/11 já inclui o Microsoft Edge WebView2 nativamente — não requer Node.js nem Python.
+
+### 2. Android (App Nativo — `.apk`)
+1. Acesse **[Releases](https://github.com/gtpgramiscelli/book6pro-monitor/releases/latest)** no seu celular Android (Android 8.0+).
+2. Baixe e instale **`Book6.Pro.16.Monitor_*_android.apk`** (permita instalação a partir do navegador/arquivos se solicitado).
+3. Recursos exclusivos do APK nativo:
+   - **Checagem Ao Vivo Nativa (5 fontes em paralelo, sem bloqueio CORS)** direto do seu IP brasileiro.
+   - **Alertas nativos em 2º plano (Jetpack WorkManager)** com canal de notificação de alta prioridade quando o notebook entrar na **Zona de Compra (≤ +10%)**, à vista ou parcelado sem juros.
+   - Abertura inteligente direto nos apps instalados (Mercado Livre, Magalu, Amazon, Inter) ou Chrome Custom Tabs, cópia de cupons com resposta tátil e cache offline local.
+
+### 3. iPhone (iOS Safari) e Android Chrome — Mobile PWA (Zero Instalação de Loja)
+1. Abra **[https://gtpgramiscelli.github.io/book6pro-monitor/](https://gtpgramiscelli.github.io/book6pro-monitor/)** no Safari (iPhone) ou Chrome (Android).
+2. No **iPhone (Safari)**: toque em **Compartilhar ↑ → Adicionar à Tela de Início**.
+3. No **Android (Chrome)**: toque em **Instalar aplicativo** no menu do navegador.
+4. Funciona em tela cheia (com suporte a Dynamic Island / Home Indicator), cache offline via Service Worker, gráficos interativos por toque e cópia de cupom em 1 toque.
 
 ---
 
-## Principais Recursos
+## Principais Recursos (v2.0.0)
 
-- **Sincronização com a Nuvem + Cache Offline**: lê automaticamente os dados públicos auditados (`data/price_history.json`, `data/weekly_summary.json`, `data/latest_status.json`) publicados nas checagens agendadas (`10h` e `18h BRT`, além do resumo semanal às sextas `11h BRT`), mantendo cache local para consulta offline.
-- **Visão Geral**:
-  - 4 indicadores principais: **Menor Preço Atual (Efetivo)**, **Melhor Parcelado sem Juros** (destacado como preferência), **Menor Histórico** (`R$ 8.254,70`) e **Teto de Compra (+10%)** (`R$ 9.080,17`, com cálculo exato da distância em `R$` e `%`).
-  - Gráfico SVG interativo com alternância de séries (*Todas*, *Efetivo c/ cashback*, *Parcelado s/ juros*, *Direto s/ cashback*), faixa verde da Zona de Compra e inspetor de pontos.
-  - Tabela de ofertas atuais com abertura em 1 clique no navegador padrão + barra de acesso rápido às 7 lojas e agregadores monitorados.
-  - Trilha de auditoria recente validando SKU, estoque e faixa de sanidade (`R$ 5.500`–`R$ 18.000`).
-- **Semana (7 Dias)**: resumo executivo da janela `Sáb–Sex`, gráfico diário e tabela dia a dia com selos de proveniência (*Coleta própria*, *Histórico verificado*, *Sem coleta no dia*).
-- **Desde o Lançamento**: linha do tempo semanal completa desde **26/08/2026**, tratando semanas sem registro público com transparência (sem zeros ou valores fabricados) e tabela filtrável.
-- **Checagem Ao Vivo (Manual)**: consulta em paralelo diretamente pelo seu IP residencial:
-  1. **Qual Notebook Comprar** (ofertas e cupons ativos para `NP960XJG-LG1BR`)
-  2. **Bench Promos** (menor preço à vista e menor parcelado sem juros)
-  3. **Samsung Shop Brasil (API VTEX)** (estoque oficial, Pix à vista e parcelamento máximo sem juros do SKU exato `NP960XJG-LG1BR`)
-- **Bandeja do Sistema (System Tray) & Alertas Nativos**:
-  - Minimização opcional na bandeja ao fechar a janela, com menu rápido (*Abrir Monitor*, *Sincronizar Nuvem*, *Checar ao Vivo*, *Sair*).
-  - Sincronização silenciosa configurável (`Desativado`, `30 min`, `60 min`) com notificações nativas do Windows deduplicadas quando uma oferta entra na **Zona de Compra (≤ +10%)**.
-  - Verificação integrada de novas versões no GitHub Releases.
+- **Sincronização Auditada + Cache Offline**: consome automaticamente os dados públicos em `data/` (`latest_status.json`, `price_history.json`, `weekly_summary.json`) atualizados diariamente às **10h e 18h BRT** (além do resumo semanal às sextas **11h BRT**).
+- **Zona de Compra Dinâmica (`≤ +10%`)**: régua visual de proximidade entre o menor histórico auditado (`R$ 8.254,70`), o teto de compra (`R$ 9.080,17`) e a melhor oferta atual (efetiva c/ cashback e parcelada sem juros).
+- **Checagem Ao Vivo v2 (5 Fontes Paralelas no Windows e Android)**:
+  1. **Qual Notebook Comprar** (todas as lojas listadas, cupons ativos e parcelamento sem juros)
+  2. **Bench Promos** (cartões de varejistas com preço à vista, parcelamento e links diretos)
+  3. **Samsung Shop Brasil (API VTEX)** (SKU `NP960XJG-LG1BR` + fallback EAN `7892509150347`, estoque oficial, Pix e parcelamento em até 18x s/ juros)
+  4. **Inter Shop** (preço direto + percentual de cashback ao vivo, detectando campanhas de 15–21% imediatamente)
+  5. **Boletando** (ofertas verificadas via Schema.org JSON-LD com validação de modelo/EAN)
+- **Consolidação por Loja & Cópia de Cupons em 1 Toque**: deduplica ofertas entre fontes combinando menor efetivo, melhor parcelamento, cupom copiável, cashback e selos de corroboração.
+- **4 Visões Completas**: **Hoje / Visão Geral**, **Semana (7 Dias)**, **Desde o Lançamento (26/08/2026)** e **Checagem Ao Vivo**, em temas **Claro** e **Escuro OLED**.
 
 ---
 
-## Arquitetura
+## Arquitetura do Repositório
 
-- **Frontend (`ui/`)**: HTML5 + CSS3 (tema Claro/Escuro adaptativo ao Windows) + ES Modules nativos, sem bundler ou CDN externa — inicialização instantânea e 100% funcional offline no WebView2.
-- **Backend (`src-tauri/`)**: Rust + Tauri v2 (`tray-icon`, `tauri-plugin-notification`, `tauri-plugin-opener`, `reqwest` com `rustls-tls`, `tokio`, `regex`, `chrono`).
-- **CI/CD (`.github/workflows/`)**:
-  - `ci.yml`: valida sintaxe JS (`node --check`) e executa `cargo test` + `cargo check --release` em `windows-latest`.
-  - `release-windows.yml`: compila os instaladores `.exe` (NSIS) e `.msi` (WiX) em `windows-latest` e publica automaticamente na aba Releases.
+- `ui/`: Frontend Desktop Windows (HTML5 + CSS3 + ES Modules, zero bundler).
+- `src-tauri/`: Backend nativo Windows em Rust + Tauri v2 (`tray-icon`, `single-instance`, `notification`, `opener`, `reqwest` c/ `rustls-tls` + `brotli`).
+- `mobile-web/`: Frontend Mobile-First compartilhado (implantado como PWA no GitHub Pages e empacotado nos assets do APK via `WebViewAssetLoader`).
+- `android/`: Aplicativo Android nativo em Kotlin (Gradle, `OkHttp`, `Coroutines`, `WebViewAssetLoader`, `SwipeRefreshLayout`, `WorkManager`, testes unitários JVM).
+- `.github/workflows/`:
+  - `ci.yml`: valida JS (`ui/` + `mobile-web/`), testes/compilação Rust (`windows-latest`) e testes/APK Android (`ubuntu-latest`).
+  - `deploy-pages.yml`: publica `mobile-web/` no GitHub Pages automaticamente.
+  - `release.yml`: valida consistência de versão entre tag, Rust, Tauri e Android; compila Windows (`.exe`/`.msi`) e Android (`.apk`) em paralelo e publica release unificada com checksums SHA-256.
 
 ---
 
 ## Privacidade
 
-Este repositório e o aplicativo Windows são **100% públicos e livres de dados pessoais**: não contêm endereços de e-mail, credenciais, tokens ou telemetria. Apenas dados públicos de preços do SKU `NP960XJG-LG1BR` são armazenados na pasta `data/`.
+Este repositório e todos os aplicativos (Windows, Android e PWA) são **100% públicos e livres de dados pessoais**: não contêm e-mails, credenciais, tokens, rastreadores ou telemetria. Apenas dados públicos de preços do SKU `NP960XJG-LG1BR` são armazenados em `data/`.

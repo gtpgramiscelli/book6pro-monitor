@@ -9,6 +9,9 @@ src-tauri/gen/
 .DS_Store
 Thumbs.db
 
+# Android APK artifacts
+*.apk
+
 # Editor directories
 .vscode/
 .idea/
