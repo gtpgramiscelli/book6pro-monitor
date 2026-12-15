@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:28:16-03:00",
+  "generated_at": "2026-12-15T10:00:56-03:00",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
   "historical_low_effective_brl": 8254.7,
@@ -8,10 +8,10 @@
   "historical_low_direct_note": "Clube Samsung 16\" Pix/à vista (04/09/2026, QNC/Bench Promos)",
   "target_ceiling_brl": 9080.17,
   "margin_pct": 0.1,
-  "latest_timestamp": "2026-12-15T08:28:16-03:00",
+  "latest_timestamp": "2026-12-15T10:00:56-03:00",
   "offers_timestamp": "2026-12-15T08:28:16-03:00",
-  "is_stale_snapshot": false,
-  "latest_audit_status": "OK",
+  "is_stale_snapshot": true,
+  "latest_audit_status": "FAILED",
   "sources_checked": [
     "Qual Notebook Comprar",
     "Bench Promos",
@@ -19,25 +19,13 @@
     "Inter Shop",
     "Boletando"
   ],
-  "sources_valid": [
-    "Qual Notebook Comprar",
-    "Bench Promos",
-    "Samsung Shop Brasil",
-    "Inter Shop",
-    "Boletando"
-  ],
-  "sources_valid_count": 5,
+  "sources_valid": [],
+  "sources_valid_count": 0,
   "sources_checked_count": 5,
-  "stores_valid": [
-    "Samsung Shop Brasil",
-    "Magazine Luiza",
-    "Mercado Livre",
-    "Amazon Brasil",
-    "Inter Shop"
-  ],
-  "stores_valid_count": 5,
-  "valid_offer_count": 9,
-  "aggregator_last_updated_hours": 0.65,
+  "stores_valid": [],
+  "stores_valid_count": 0,
+  "valid_offer_count": 0,
+  "aggregator_last_updated_hours": null,
   "best_effective_brl": 10889.0,
   "best_direct_brl": 10889.0,
   "best_installment_brl": 11890.0,
@@ -203,6 +191,38 @@
     }
   ],
   "recent_audit_log": [
+    {
+      "timestamp": "2026-12-15T10:00:56-03:00",
+      "entry_id": "check-2026-12-15T10-00-56",
+      "audit_status": "FAILED",
+      "sources_checked": [
+        "Qual Notebook Comprar",
+        "Bench Promos",
+        "Samsung Shop Brasil",
+        "Inter Shop",
+        "Boletando"
+      ],
+      "sources_valid": [],
+      "stores_valid": [],
+      "stores_valid_count": 0,
+      "valid_offer_count": 0,
+      "rejected_offers": [],
+      "best_effective_brl": null,
+      "best_direct_brl": null,
+      "best_installment_brl": null,
+      "historical_low_effective_brl": 8254.7,
+      "historical_low_direct_brl": 8893.0,
+      "target_ceiling_brl": 9080.17,
+      "decision": "NO_ALERT",
+      "alert_suppressed": false,
+      "alert_suppressed_reason": null,
+      "is_new_all_time_low": false,
+      "consecutive_failures": 1,
+      "consecutive_degraded": 1,
+      "aggregator_freshness_ok": true,
+      "aggregator_last_updated_hours": null,
+      "notes": "Coleta determinística 5-fontes (0/5 fontes OK: nenhuma). 0 oferta(s) em 0 loja(s) (nenhuma)."
+    },
     {
       "timestamp": "2026-12-15T08:28:16-03:00",
       "entry_id": "check-2026-12-15T08-28-16",

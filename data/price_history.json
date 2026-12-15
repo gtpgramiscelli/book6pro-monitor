@@ -10,9 +10,9 @@
     "historical_low_direct_brl": 8893.0,
     "historical_low_direct_note": "Clube Samsung 16\" Pix/à vista (04/09/2026, QNC/Bench Promos)",
     "target_ceiling_brl": 9080.17,
-    "last_updated": "2026-12-15T08:28:16-03:00",
-    "consecutive_failures": 0,
-    "consecutive_degraded": 0,
+    "last_updated": "2026-12-15T10:00:56-03:00",
+    "consecutive_failures": 1,
+    "consecutive_degraded": 1,
     "last_buy_alert": null,
     "last_audit_alert": null
   },
@@ -1255,6 +1255,35 @@
         "notes": "Coleta determinística 5-fontes (5/5 fontes OK: Qual Notebook Comprar, Bench Promos, Samsung Shop Brasil, Inter Shop, Boletando). 9 oferta(s) em 5 loja(s) (Samsung Shop Brasil, Magazine Luiza, Mercado Livre, Amazon Brasil, Inter Shop). QNC atualizado em 15/dez às 07h49 (~0.7h atrás).",
         "aggregator_freshness_ok": true,
         "aggregator_last_updated_hours": 0.65
+      }
+    },
+    {
+      "id": "check-2026-12-15T10-00-56",
+      "timestamp": "2026-12-15T10:00:56-03:00",
+      "date_label": "15/12 10h",
+      "source_type": "scheduled_check",
+      "best_effective_brl": null,
+      "best_direct_brl": null,
+      "best_installment_brl": null,
+      "best_offer": null,
+      "best_installment_offer": null,
+      "offers": [],
+      "audit": {
+        "status": "FAILED",
+        "sources_checked": [
+          "Qual Notebook Comprar",
+          "Bench Promos",
+          "Samsung Shop Brasil",
+          "Inter Shop",
+          "Boletando"
+        ],
+        "sources_valid": [],
+        "stores_valid": [],
+        "stores_valid_count": 0,
+        "rejected_offers": [],
+        "notes": "Coleta determinística 5-fontes (0/5 fontes OK: nenhuma). 0 oferta(s) em 0 loja(s) (nenhuma).",
+        "aggregator_freshness_ok": true,
+        "aggregator_last_updated_hours": null
       }
     }
   ]
