@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:00:00-03:00",
+  "generated_at": "2026-12-15T18:00:00-03:00",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
   "historical_low_effective_brl": 8254.7,
@@ -8,8 +8,8 @@
   "historical_low_direct_note": "Clube Samsung 16\" Pix/à vista (04/09/2026, QNC/Bench Promos)",
   "target_ceiling_brl": 9080.17,
   "margin_pct": 0.1,
-  "latest_timestamp": "2026-12-15T10:00:00-03:00",
-  "offers_timestamp": "2026-12-15T10:00:00-03:00",
+  "latest_timestamp": "2026-12-15T18:00:00-03:00",
+  "offers_timestamp": "2026-12-15T18:00:00-03:00",
   "is_stale_snapshot": false,
   "latest_audit_status": "OK",
   "sources_checked": [
@@ -33,7 +33,7 @@
   ],
   "stores_valid_count": 5,
   "valid_offer_count": 5,
-  "aggregator_last_updated_hours": 17.1,
+  "aggregator_last_updated_hours": 9.1,
   "best_effective_brl": 10889.0,
   "best_direct_brl": 10889.0,
   "best_installment_brl": 11890.0,
@@ -131,6 +131,46 @@
     }
   ],
   "recent_audit_log": [
+    {
+      "timestamp": "2026-12-15T18:00:00-03:00",
+      "entry_id": "check-2026-12-15T18-00-00",
+      "audit_status": "OK",
+      "sources_checked": [
+        "Qual Notebook Comprar",
+        "Bench Promos",
+        "Inter Shop"
+      ],
+      "sources_valid": [
+        "Qual Notebook Comprar",
+        "Bench Promos",
+        "Inter Shop"
+      ],
+      "stores_valid": [
+        "Samsung Shop Brasil",
+        "Magazine Luiza",
+        "Mercado Livre",
+        "Amazon Brasil",
+        "Inter Shop"
+      ],
+      "stores_valid_count": 5,
+      "valid_offer_count": 5,
+      "rejected_offers": [],
+      "best_effective_brl": 10889.0,
+      "best_direct_brl": 10889.0,
+      "best_installment_brl": 11890.0,
+      "historical_low_effective_brl": 8254.7,
+      "historical_low_direct_brl": 8893.0,
+      "target_ceiling_brl": 9080.17,
+      "decision": "NO_ALERT",
+      "alert_suppressed": false,
+      "alert_suppressed_reason": null,
+      "is_new_all_time_low": false,
+      "consecutive_failures": 0,
+      "consecutive_degraded": 0,
+      "aggregator_freshness_ok": true,
+      "aggregator_last_updated_hours": 9.1,
+      "notes": "Checagem agendada 18h BRT (15/12/2026). Qual Notebook Comprar atualizado em 15/dez às 08h52 BRT (~9,1h atrás) com Samsung Shop R$ 10.889 (MEUDESCONTO), Magalu R$ 11.066 / 10x R$ 1.189, Mercado Livre R$ 11.519 (400 OFF) e Amazon R$ 11.899 / 12x; Bench Promos confirma Amazon 12x s/ juros; Inter Shop verificado diretamente a R$ 12.869,10 com 1% cashback (sem campanha de 15–21%)."
+    },
     {
       "timestamp": "2026-12-15T10:00:00-03:00",
       "entry_id": "check-2026-12-15T10-00-00",
