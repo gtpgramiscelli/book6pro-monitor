@@ -1,0 +1,59 @@
+{
+  "name": "Book6 Pro 16\" Monitor",
+  "short_name": "Book6 Monitor",
+  "description": "Monitor auditado de preços do Samsung Galaxy Book6 Pro 16\" (Ultra X7 / 32 GB / 1 TB — SKU NP960XJG-LG1BR) com histórico semanal e alertas na Zona de Compra.",
+  "version": "2.0.0",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "theme_color": "#090C11",
+  "background_color": "#090C11",
+  "categories": ["shopping", "finance", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ofertas de Hoje",
+      "short_name": "Hoje",
+      "description": "Ver melhor preço atual e Zona de Compra",
+      "url": "./#hoje",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Semana (7 Dias)",
+      "short_name": "Semana",
+      "description": "Gráfico e resumo dos últimos 7 dias",
+      "url": "./#semana",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Checagem Ao Vivo",
+      "short_name": "Ao Vivo",
+      "description": "Verificar lojas e cupons agora",
+      "url": "./#aovivo",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
