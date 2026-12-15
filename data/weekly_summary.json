@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:00:57-03:00",
+  "generated_at": "2026-12-15T10:01:51-03:00",
   "as_of_date": "2026-12-15",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
@@ -30,9 +30,9 @@
     "in_buy_zone": false,
     "days_with_data": 7,
     "audit_checks_total": 6,
-    "audit_ok_count": 5,
+    "audit_ok_count": 6,
     "audit_degraded_count": 0,
-    "audit_failed_count": 1
+    "audit_failed_count": 0
   },
   "last_7_days": [
     {
