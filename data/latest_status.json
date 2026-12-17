@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:00:00-03:00",
+  "generated_at": "2026-12-17T18:00:00-03:00",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
   "historical_low_effective_brl": 8254.7,
@@ -8,8 +8,8 @@
   "historical_low_direct_note": "Clube Samsung 16\" Pix/à vista (04/09/2026, QNC/Bench Promos)",
   "target_ceiling_brl": 9080.17,
   "margin_pct": 0.1,
-  "latest_timestamp": "2026-12-17T10:00:00-03:00",
-  "offers_timestamp": "2026-12-17T10:00:00-03:00",
+  "latest_timestamp": "2026-12-17T18:00:00-03:00",
+  "offers_timestamp": "2026-12-17T18:00:00-03:00",
   "is_stale_snapshot": false,
   "latest_audit_status": "OK",
   "sources_checked": [
@@ -31,7 +31,7 @@
   ],
   "stores_valid_count": 2,
   "valid_offer_count": 2,
-  "aggregator_last_updated_hours": 14.9,
+  "aggregator_last_updated_hours": 22.9,
   "best_effective_brl": 11599.0,
   "best_direct_brl": 11599.0,
   "best_installment_brl": 11599.0,
@@ -78,6 +78,87 @@
     }
   ],
   "recent_audit_log": [
+    {
+      "timestamp": "2026-12-17T18:00:00-03:00",
+      "entry_id": "check-2026-12-17T18-00-00",
+      "audit_status": "OK",
+      "sources_checked": [
+        "Qual Notebook Comprar",
+        "Inter Shop",
+        "Samsung Shop Brasil",
+        "Mercado Livre",
+        "Magazine Luiza"
+      ],
+      "sources_valid": [
+        "Qual Notebook Comprar",
+        "Inter Shop"
+      ],
+      "stores_valid": [
+        "Amazon Brasil",
+        "Inter Shop"
+      ],
+      "stores_valid_count": 2,
+      "valid_offer_count": 2,
+      "rejected_offers": [
+        {
+          "store": "Samsung Shop Brasil",
+          "source": "Samsung Shop Brasil",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Ultra X7 358H, 32GB, 1TB SSD, Arc B390, NP960XJG-LG1BR",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 12869.1,
+          "price_effective_brl": 12869.1,
+          "price_installment_brl": 14299.0,
+          "in_stock": false,
+          "url": "https://shop.samsung.com/br/samsung-galaxy-book6-pro-16-touch-amoled-2x-ultra-x7-358h-32gb-1tb-ssd-intel-arc-b390/p",
+          "reasons": [
+            "out_of_stock"
+          ]
+        },
+        {
+          "store": "Mercado Livre",
+          "source": "Mercado Livre",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 11899.0,
+          "price_effective_brl": 11899.0,
+          "price_installment_brl": 11899.0,
+          "in_stock": false,
+          "url": "https://www.mercadolivre.com.br/notebook-samsung-galaxy-book6-pro-16-amoled-copilot-pc-windows-11-home-ultra-x7-32gb-1tb-ssd-arc-b390-159-kg/p/MLB78224604",
+          "reasons": [
+            "out_of_stock"
+          ]
+        },
+        {
+          "store": "Magazine Luiza",
+          "source": "Magazine Luiza",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 11066.07,
+          "price_effective_brl": 11066.07,
+          "price_installment_brl": 11899.0,
+          "in_stock": false,
+          "url": "https://www.magazineluiza.com.br/notebook-samsung-galaxy-book6-pro-16-amoled-copilot-pc-windows-11-home-ultra-x7-32gb-1tb-ssd-arc-b390-1-59-kg/p/je85dd67k9/in/nsbo/",
+          "reasons": [
+            "out_of_stock"
+          ]
+        }
+      ],
+      "best_effective_brl": 11599.0,
+      "best_direct_brl": 11599.0,
+      "best_installment_brl": 11599.0,
+      "historical_low_effective_brl": 8254.7,
+      "historical_low_direct_brl": 8893.0,
+      "target_ceiling_brl": 9080.17,
+      "decision": "NO_ALERT",
+      "alert_suppressed": false,
+      "alert_suppressed_reason": null,
+      "is_new_all_time_low": false,
+      "consecutive_failures": 0,
+      "consecutive_degraded": 0,
+      "aggregator_freshness_ok": true,
+      "aggregator_last_updated_hours": 22.9,
+      "notes": "Checagem agendada 18h BRT (17/12/2026). Quadro de ruptura nas lojas oficiais Samsung mantido: Samsung Shop Brasil (Esgotado na verificação direta), Mercado Livre MLB78224604 e MLBU5923488199 (indisponíveis no momento) e Magazine Luiza je85dd67k9 (Produto indisponível) seguem sem estoque. Qual Notebook Comprar (última atualização em 16/dez às 19h05 BRT, ~22,9h atrás) segue exibindo apenas Amazon Brasil em estoque a R$ 11.599,00 à vista ou 12x de R$ 966,58 sem juros. Inter Shop (shopping.inter.co) mantém anúncio de catálogo ativo a R$ 12.869,10 com 1% cashback correntista (R$ 12.740,41 efetivo; sem campanha de 15–21%; atenção: redireciona ao site parceiro Samsung atualmente esgotado). Bench Promos continua exibindo cache desatualizado de ML/Samsung."
+    },
     {
       "timestamp": "2026-12-17T10:00:00-03:00",
       "entry_id": "check-2026-12-17T10-00-00",
