@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T18:01:42-03:00",
-  "as_of_date": "2026-12-17",
+  "generated_at": "2026-12-18T10:01:58-03:00",
+  "as_of_date": "2026-12-18",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
   "historical_low_effective_brl": 8254.7,
@@ -8,9 +8,9 @@
   "target_ceiling_brl": 9080.17,
   "margin_pct": 0.1,
   "window": {
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-17",
-    "label": "11/12 a 17/12/2026",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-18",
+    "label": "12/12 a 18/12/2026",
     "days_count": 7
   },
   "executive_summary": {
@@ -21,10 +21,10 @@
     "week_min_installment_detail": "10x s/ juros de R$ 1.078,40",
     "week_min_installment_store": "Mercado Livre (Loja Oficial Samsung)",
     "week_max_effective_brl": 11599.0,
-    "week_avg_effective_brl": 10744.14,
-    "prev_week_min_effective_brl": 10846.0,
-    "delta_vs_prev_week_brl": -497.0,
-    "delta_vs_prev_week_pct": -4.58,
+    "week_avg_effective_brl": 10860.43,
+    "prev_week_min_effective_brl": 10784.99,
+    "delta_vs_prev_week_brl": -435.99,
+    "delta_vs_prev_week_pct": -4.04,
     "gap_to_ceiling_brl": 1268.83,
     "gap_to_ceiling_pct": 13.97,
     "in_buy_zone": false,
@@ -35,22 +35,6 @@
     "audit_failed_count": 0
   },
   "last_7_days": [
-    {
-      "date": "2026-12-11",
-      "date_label": "11/12",
-      "weekday_short": "Sex",
-      "min_effective_brl": 10784.99,
-      "min_installment_brl": 10784.99,
-      "min_direct_brl": 10784.99,
-      "installment_detail": "10x s/ juros de R$ 1.078,50",
-      "best_store": "Mercado Livre (Loja Oficial Samsung)",
-      "best_installment_store": "Mercado Livre (Loja Oficial Samsung)",
-      "coupon_cashback": "Cupom: 400 OFF (ativar no anúncio)",
-      "url": "https://www.mercadolivre.com.br/notebook-samsung-galaxy-book6-pro-16-amoled-copilot-pc-windows-11-home-ultra-x7-32gb-1tb-ssd-arc-b390-159-kg/p/MLB78224604",
-      "checks_count": 1,
-      "in_buy_zone": false,
-      "provenance": "Coleta própria"
-    },
     {
       "date": "2026-12-12",
       "date_label": "12/12",
@@ -144,6 +128,22 @@
       "coupon_cashback": "Preço direto",
       "url": "https://www.amazon.com.br/Samsung-Galaxy-Book6-AMOLED-Windows/dp/B0HFQJ122F",
       "checks_count": 2,
+      "in_buy_zone": false,
+      "provenance": "Coleta própria"
+    },
+    {
+      "date": "2026-12-18",
+      "date_label": "18/12",
+      "weekday_short": "Sex",
+      "min_effective_brl": 11599.0,
+      "min_installment_brl": 11599.0,
+      "min_direct_brl": 11599.0,
+      "installment_detail": "12x s/ juros de R$ 966,58",
+      "best_store": "Amazon Brasil",
+      "best_installment_store": "Amazon Brasil",
+      "coupon_cashback": "Preço direto",
+      "url": "https://www.amazon.com.br/Samsung-Galaxy-Book6-AMOLED-Windows/dp/B0HFQJ122F",
+      "checks_count": 1,
       "in_buy_zone": false,
       "provenance": "Coleta própria"
     }
