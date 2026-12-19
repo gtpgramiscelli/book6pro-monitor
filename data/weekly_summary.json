@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T18:02:03-03:00",
-  "as_of_date": "2026-12-18",
+  "generated_at": "2026-12-19T10:02:18-03:00",
+  "as_of_date": "2026-12-19",
   "sku": "NP960XJG-LG1BR",
   "product_name": "Samsung Galaxy Book6 Pro 16\" — Ultra X7 / 32 GB / 1 TB",
   "historical_low_effective_brl": 8254.7,
@@ -8,9 +8,9 @@
   "target_ceiling_brl": 9080.17,
   "margin_pct": 0.1,
   "window": {
-    "start_date": "2026-12-12",
-    "end_date": "2026-12-18",
-    "label": "12/12 a 18/12/2026",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-19",
+    "label": "13/12 a 19/12/2026",
     "days_count": 7
   },
   "executive_summary": {
@@ -21,36 +21,20 @@
     "week_min_installment_detail": "10x s/ juros de R$ 1.078,40",
     "week_min_installment_store": "Mercado Livre (Loja Oficial Samsung)",
     "week_max_effective_brl": 11599.0,
-    "week_avg_effective_brl": 10860.43,
-    "prev_week_min_effective_brl": 10784.99,
-    "delta_vs_prev_week_brl": -435.99,
-    "delta_vs_prev_week_pct": -4.04,
+    "week_avg_effective_brl": 11039.0,
+    "prev_week_min_effective_brl": 10349.0,
+    "delta_vs_prev_week_brl": 0.0,
+    "delta_vs_prev_week_pct": 0.0,
     "gap_to_ceiling_brl": 1268.83,
     "gap_to_ceiling_pct": 13.97,
     "in_buy_zone": false,
     "days_with_data": 7,
-    "audit_checks_total": 12,
-    "audit_ok_count": 12,
+    "audit_checks_total": 13,
+    "audit_ok_count": 13,
     "audit_degraded_count": 0,
     "audit_failed_count": 0
   },
   "last_7_days": [
-    {
-      "date": "2026-12-12",
-      "date_label": "12/12",
-      "weekday_short": "Sáb",
-      "min_effective_brl": 10349.0,
-      "min_installment_brl": 10784.0,
-      "min_direct_brl": 10349.0,
-      "installment_detail": "10x s/ juros de R$ 1.078,40 (ML c/ 400 OFF)",
-      "best_store": "Samsung Shop Brasil",
-      "best_installment_store": "Mercado Livre (Loja Oficial Samsung)",
-      "coupon_cashback": "Cupom: LIVE1212 (à vista) · ML 400 OFF (10x)",
-      "url": "https://quenotebookcomprar.com.br/samsung-galaxy-book6-pro-np960xjg-lg1br/",
-      "checks_count": 0,
-      "in_buy_zone": false,
-      "provenance": "Histórico verificado"
-    },
     {
       "date": "2026-12-13",
       "date_label": "13/12",
@@ -144,6 +128,22 @@
       "coupon_cashback": "Preço direto",
       "url": "https://www.amazon.com.br/Samsung-Galaxy-Book6-AMOLED-Windows/dp/B0HFQJ122F",
       "checks_count": 2,
+      "in_buy_zone": false,
+      "provenance": "Coleta própria"
+    },
+    {
+      "date": "2026-12-19",
+      "date_label": "19/12",
+      "weekday_short": "Sáb",
+      "min_effective_brl": 11599.0,
+      "min_installment_brl": 11599.0,
+      "min_direct_brl": 11599.0,
+      "installment_detail": "12x s/ juros de R$ 966,58",
+      "best_store": "Amazon Brasil",
+      "best_installment_store": "Amazon Brasil",
+      "coupon_cashback": "Preço direto",
+      "url": "https://www.amazon.com.br/Samsung-Galaxy-Book6-AMOLED-Windows/dp/B0HFQJ122F",
+      "checks_count": 1,
       "in_buy_zone": false,
       "provenance": "Coleta própria"
     }
