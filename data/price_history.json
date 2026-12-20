@@ -10,7 +10,7 @@
     "historical_low_direct_brl": 8893.0,
     "historical_low_direct_note": "Clube Samsung 16\" Pix/à vista (04/09/2026, QNC/Bench Promos)",
     "target_ceiling_brl": 9080.17,
-    "last_updated": "2026-12-19T18:00:00-03:00",
+    "last_updated": "2026-12-20T10:00:00-03:00",
     "consecutive_failures": 0,
     "consecutive_degraded": 0,
     "last_buy_alert": null,
@@ -2745,6 +2745,151 @@
         "notes": "Checagem agendada 18h BRT (19/12/2026). Qual Notebook Comprar atualizou hoje às 11h45 BRT (~6,3h atrás) exibindo Amazon Brasil a R$ 11.599,00 à vista ou 12x de R$ 966,58 sem juros e registrando oferta do Mercado Livre a R$ 11.531,00 à vista c/ cupom 400 OFF (R$ 11.899,00 sem cupom). Porém, na verificação direta às 18h00 BRT, ambos os anúncios do Mercado Livre (MLB78224604 da Loja Oficial Samsung e MLBU5923488199) exibem 'Este produto está indisponível no momento', assim como Samsung Shop Brasil (Esgotado, tabela R$ 14.299,00) e Magazine Luiza je85dd67k9 (Produto indisponível). Inter Shop (shopping.inter.co) mantém catálogo ativo a R$ 12.869,10 com 1% de cashback correntista (R$ 128,69 → R$ 12.740,41 efetivo; 0,7% não correntista; sem campanha de 15–21%; redireciona à parceira Samsung atualmente esgotada). Bench Promos segue com cache antigo e não há novas promoções/cupons no Pelando, Promobit ou varejistas alternativos.",
         "aggregator_freshness_ok": true,
         "aggregator_last_updated_hours": 6.3
+      }
+    },
+    {
+      "id": "check-2026-12-20T10-00-00",
+      "timestamp": "2026-12-20T10:00:00-03:00",
+      "date_label": "20/12 10h",
+      "source_type": "scheduled_check",
+      "best_effective_brl": 11599.0,
+      "best_direct_brl": 11599.0,
+      "best_installment_brl": 11599.0,
+      "best_offer": {
+        "store": "Amazon Brasil",
+        "source": "Qual Notebook Comprar",
+        "title": "Notebook Samsung Galaxy Book6 Pro 16\" NP960XJG-LG1BR Intel Core Ultra X7 358H 32GB RAM 1TB SSD Windows 11 Home",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 11599.0,
+        "price_effective_brl": 11599.0,
+        "price_installment_brl": 11599.0,
+        "installments_max": 12,
+        "payment_method": "12x de R$ 966,58 sem juros ou à vista (R$ 11.599,00) · confirmado no QNC (19/12 11h45)",
+        "coupon": null,
+        "cashback_pct": 0.0,
+        "cashback_brl": 0.0,
+        "url": "https://www.amazon.com.br/Samsung-Galaxy-Book6-AMOLED-Windows/dp/B0HFQJ122F",
+        "in_stock": true,
+        "notes": null
+      },
+      "best_installment_offer": {
+        "store": "Amazon Brasil",
+        "source": "Qual Notebook Comprar",
+        "title": "Notebook Samsung Galaxy Book6 Pro 16\" NP960XJG-LG1BR Intel Core Ultra X7 358H 32GB RAM 1TB SSD Windows 11 Home",
+        "sku": "NP960XJG-LG1BR",
+        "price_direct_brl": 11599.0,
+        "price_effective_brl": 11599.0,
+        "price_installment_brl": 11599.0,
+        "installments_max": 12,
+        "payment_method": "12x de R$ 966,58 sem juros ou à vista (R$ 11.599,00) · confirmado no QNC (19/12 11h45)",
+        "coupon": null,
+        "cashback_pct": 0.0,
+        "cashback_brl": 0.0,
+        "url": "https://www.amazon.com.br/Samsung-Galaxy-Book6-AMOLED-Windows/dp/B0HFQJ122F",
+        "in_stock": true,
+        "notes": null
+      },
+      "offers": [
+        {
+          "store": "Amazon Brasil",
+          "source": "Qual Notebook Comprar",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" NP960XJG-LG1BR Intel Core Ultra X7 358H 32GB RAM 1TB SSD Windows 11 Home",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 11599.0,
+          "price_effective_brl": 11599.0,
+          "price_installment_brl": 11599.0,
+          "installments_max": 12,
+          "payment_method": "12x de R$ 966,58 sem juros ou à vista (R$ 11.599,00) · confirmado no QNC (19/12 11h45)",
+          "coupon": null,
+          "cashback_pct": 0.0,
+          "cashback_brl": 0.0,
+          "url": "https://www.amazon.com.br/Samsung-Galaxy-Book6-AMOLED-Windows/dp/B0HFQJ122F",
+          "in_stock": true,
+          "notes": null
+        },
+        {
+          "store": "Inter Shop",
+          "source": "Inter Shop",
+          "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg Grafite",
+          "sku": "NP960XJG-LG1BR",
+          "price_direct_brl": 12869.1,
+          "price_effective_brl": 12740.41,
+          "price_installment_brl": null,
+          "installments_max": null,
+          "payment_method": "Inter Shop (parceiro Samsung) · 1% cashback correntista (R$ 128,69; redireciona à Samsung atualmente esgotada)",
+          "coupon": null,
+          "cashback_pct": 1.0,
+          "cashback_brl": 128.69,
+          "url": "https://shopping.inter.co/Notebook-Samsung-Galaxy-Book6/pa/ea5c2894-1f2e-42d7-bccc-e6f340475679",
+          "in_stock": true,
+          "notes": null
+        }
+      ],
+      "audit": {
+        "status": "OK",
+        "sources_checked": [
+          "Qual Notebook Comprar",
+          "Inter Shop",
+          "Samsung Shop Brasil",
+          "Mercado Livre",
+          "Magazine Luiza"
+        ],
+        "sources_valid": [
+          "Qual Notebook Comprar",
+          "Inter Shop"
+        ],
+        "stores_valid": [
+          "Amazon Brasil",
+          "Inter Shop"
+        ],
+        "stores_valid_count": 2,
+        "rejected_offers": [
+          {
+            "store": "Mercado Livre",
+            "source": "Mercado Livre",
+            "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg",
+            "sku": "NP960XJG-LG1BR",
+            "price_direct_brl": 11531.0,
+            "price_effective_brl": 11531.0,
+            "price_installment_brl": 11899.0,
+            "in_stock": false,
+            "url": "https://www.mercadolivre.com.br/notebook-samsung-galaxy-book6-pro-16-amoled-copilot-pc-windows-11-home-ultra-x7-32gb-1tb-ssd-arc-b390-159-kg/p/MLB78224604",
+            "reasons": [
+              "out_of_stock"
+            ]
+          },
+          {
+            "store": "Samsung Shop Brasil",
+            "source": "Samsung Shop Brasil",
+            "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Ultra X7 358H, 32GB, 1TB SSD, Arc B390, NP960XJG-LG1BR",
+            "sku": "NP960XJG-LG1BR",
+            "price_direct_brl": 14299.0,
+            "price_effective_brl": 14299.0,
+            "price_installment_brl": 14299.0,
+            "in_stock": false,
+            "url": "https://shop.samsung.com/br/samsung-galaxy-book6-pro-16-touch-amoled-2x-ultra-x7-358h-32gb-1tb-ssd-intel-arc-b390/p",
+            "reasons": [
+              "out_of_stock"
+            ]
+          },
+          {
+            "store": "Magazine Luiza",
+            "source": "Magazine Luiza",
+            "title": "Notebook Samsung Galaxy Book6 Pro 16\" AMOLED Copilot+ PC, Windows 11 Home, Ultra X7, 32GB, 1TB SSD, Arc B390, 1.59 kg",
+            "sku": "NP960XJG-LG1BR",
+            "price_direct_brl": 11066.07,
+            "price_effective_brl": 11066.07,
+            "price_installment_brl": 11899.0,
+            "in_stock": false,
+            "url": "https://www.magazineluiza.com.br/notebook-samsung-galaxy-book6-pro-16-amoled-copilot-pc-windows-11-home-ultra-x7-32gb-1tb-ssd-arc-b390-1-59-kg/p/je85dd67k9/in/nsbo/",
+            "reasons": [
+              "out_of_stock"
+            ]
+          }
+        ],
+        "notes": "Checagem agendada 10h BRT (20/12/2026). Qual Notebook Comprar mantém última atualização de 19/12 às 11h45 BRT (~22,3h atrás, dentro da janela de frescor) exibindo Amazon Brasil a R$ 11.599,00 à vista ou 12x de R$ 966,58 sem juros e registrando a oferta do Mercado Livre de 19/12 11h45 a R$ 11.531,00 à vista c/ cupom 400 OFF (R$ 11.899,00 sem cupom). Porém, na verificação direta às 10h00 BRT de 20/12, ambos os anúncios do Mercado Livre (MLB78224604 da Loja Oficial Samsung e MLBU5923488199) seguem 'Este produto está indisponível no momento', assim como Samsung Shop Brasil (Esgotado / 'Avise-me quando chegar', tabela R$ 14.299,00) e Magazine Luiza je85dd67k9 (Produto indisponível). Inter Shop (shopping.inter.co) mantém catálogo ativo a R$ 12.869,10 com 1% de cashback correntista (R$ 128,69 → R$ 12.740,41 efetivo; 0,7% não correntista; sem campanha de 15–21%; redireciona à parceira Samsung atualmente esgotada). Bench Promos segue com cache antigo e não há novas promoções/cupons no Pelando, Promobit ou varejistas alternativos.",
+        "aggregator_freshness_ok": true,
+        "aggregator_last_updated_hours": 22.3
       }
     }
   ]
